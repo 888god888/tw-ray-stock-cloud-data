@@ -2,6 +2,10 @@ name: 更新台股盤後資料
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - automation/stock-update.txt
 
 permissions:
   contents: write
